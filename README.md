@@ -22,21 +22,21 @@ Interactive slicers for filtering the data by:
 
 ### Main Charts (Center)
 - **Total Discount** (Donut Chart)  
-  ![Dashboard Overview](images/overview.png)  
+  ![Dashboard Overview](overview.png)  
 
 - **Total Profit** (Bar Chart)  
-  ![Dashboard Overview](images/overview.png)  
+  ![Dashboard Overview](overview.png)  
 
 - **Total Sales** (Bar Chart)  
-  ![Dashboard Overview](images/overview.png)  
+  ![Dashboard Overview](overview.png)  
 
 ### Bottom Section
 - **Detailed Data Table**  
   Shows all transaction-level data used in the dashboard.
-  ![Dashboard Overview](images/overview.png)  
+  ![Dashboard Overview](overview.png)  
 
 - **Sales Trend**  
   Line chart showing **Total Sales by Month and Year**  
-  ![Dashboard Overview](images/overview.png)  
+  ![Dashboard Overview](overview.png)  
 
 ## File Structure
